@@ -99,7 +99,7 @@
         "url": "https://github.com/ExFu/orchestration.git",
         "path": "plugins/exfu-orchestration",
         "ref": "main",
-        "sha": "07246c7525e6a778c1cd16ae3f23039ae67ba7f9"
+        "sha": "a912bbbb397fb19818b5e927ee35d2f070fed614"
       },
       "description": "How ExFu agents work together: Claude and Codex as orchestrators and lane workers, with shared session-naming, handover and sign-off rules, the tiered planning methodology, and grounded delegation to subscription-billed CLI agents. Pairs optionally with agent-plan-visualiser and agent-messaging.",
       "author": {
